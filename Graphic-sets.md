@@ -1,7 +1,23 @@
 Documentation for developing your own graphic sets.
 
 ## Index
-* [WIP](#wip)
+* [Base](#base)
+  * [Defines](#defines)
+* [Graphics]
+  * [Tilemaps]
+* [Palettes]
 
-## WIP
+## Base
+WIP
+
+### Defines
+WIP
+
+## Graphics
+WIP
+
+### Tilemaps
+WIP
+
+## Palettes
 WIP
