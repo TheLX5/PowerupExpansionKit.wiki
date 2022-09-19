@@ -1,7 +1,7 @@
 Documentation for developing custom items
 
 ## Index
-* [Structure](#structure)
+* [Base](#base)
   * [Defines](#defines)
 * [Behavior](#behavior)
   * [Init](#init)
@@ -9,7 +9,7 @@ Documentation for developing custom items
   * [Collected item](#collected-item)
   * [Item Box](#item-box)
 
-## Structure
+## Base
 WIP 
 
 ### Defines
