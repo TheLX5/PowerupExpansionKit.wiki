@@ -3,9 +3,11 @@ Documentation for developing your own graphic sets.
 ## Index
 * [Base](#base)
   * [Defines](#defines)
-* [Graphics]
-  * [Tilemaps]
-* [Palettes]
+* [Graphics](#graphics)
+  * [Player](#player)
+  * [Extra tile](#extra-tile)
+  * [Tilemaps](#tilemaps)
+* [Palettes](#palettes)
 
 ## Base
 WIP
@@ -14,6 +16,12 @@ WIP
 WIP
 
 ## Graphics
+WIP
+
+### Player
+WIP
+
+### Extra tile
 WIP
 
 ### Tilemaps
