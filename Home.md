@@ -16,4 +16,5 @@ The project was built upon my personal needs, I will not care if you don't use t
 ## Third party resources used
 - [32x32 Player Tilemap Patch 1.5](https://www.smwcentral.net/?p=section&a=details&id=26000)
 - [Better Powerdown](https://www.smwcentral.net/?p=section&a=details&id=13800)
+- Smooth animations - Unreleased resource made by LMPuny
 - [Dynamic Spriteset System v2.00](https://github.com/TheLX5/DynamicSpritesetSystem)
